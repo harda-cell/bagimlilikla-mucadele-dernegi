@@ -1,0 +1,107 @@
+import React from "react";
+
+// Bağımlılıkla Mücadele Derneği - Web sitesi (gerçek olmayan örnek)
+// NOT: Bu web sitesi ve dernek GERÇEK DEĞİLDİR. Eğitim ve örnek amaçlı hazırlanmıştır.
+
+export default function LogoWebsite() {
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-800 antialiased">
+      {/* Uyarı Banner */}
+      <div className="bg-red-100 text-red-700 text-center text-sm py-2 font-medium">
+        ⚠️ Bu web sitesi ve dernek GERÇEK DEĞİLDİR. Sadece örnek tasarımdır.
+      </div>
+
+      {/* NAVBAR */}
+      <header className="bg-white shadow-sm">
+        <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <img
+              src="/assets/logo.png"
+              alt="Bağımlılıkla Mücadele Derneği Logo"
+              className="w-14 h-14 object-contain"
+            />
+            <div>
+              <h1 className="text-lg font-semibold leading-none">Bağımlılıkla Mücadele Derneği</h1>
+              <p className="text-sm text-gray-500">Umut, Destek, Yeniden Başlangıç</p>
+            </div>
+          </div>
+
+          <nav className="hidden md:flex gap-6 items-center text-sm">
+            <a href="#about" className="hover:text-sky-700">Hakkımızda</a>
+            <a href="#programs" className="hover:text-sky-700">Programlar</a>
+            <a href="#volunteer" className="hover:text-sky-700">Gönüllülük</a>
+            <a href="#contact" className="px-4 py-2 bg-sky-600 text-white rounded-md shadow-sm hover:bg-sky-700">İletişim</a>
+          </nav>
+        </div>
+      </header>
+
+      {/* HERO */}
+      <main>
+        <section className="bg-white">
+          <div className="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <div>
+              <h2 className="text-3xl md:text-4xl font-extrabold leading-tight">
+                Umut veriyoruz. Hayatları değiştiriyoruz.
+              </h2>
+              <p className="mt-4 text-gray-600">Bağımlılıkla mücadelede destek, rehabilitasyon ve toplumsal farkındalık için çalışmalar yürütüyoruz. Rehabilitasyon, danışmanlık ve aile destek programlarımız hakkında bilgi alın.</p>
+
+              <div className="mt-6 flex gap-3">
+                <a href="#programs" className="inline-block px-5 py-3 bg-sky-600 text-white rounded-md font-medium shadow-sm hover:bg-sky-700">Programlarımıza Göz At</a>
+                <a href="#volunteer" className="inline-block px-5 py-3 border border-sky-600 text-sky-600 rounded-md font-medium hover:bg-sky-50">Gönüllü Ol</a>
+              </div>
+            </div>
+
+            <div className="flex justify-center">
+              <div className="w-80 h-80 bg-gradient-to-br from-white to-gray-100 rounded-xl shadow-lg flex items-center justify-center">
+                <img src="/assets/logo.png" alt="logo large" className="w-48 h-48 object-contain" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ABOUT */}
+        <section id="about" className="max-w-6xl mx-auto px-6 py-12">
+          <div className="text-center mb-4 text-sm text-gray-500 italic">
+            Bu dernek ve içerikleri tamamen örnek amaçlıdır.
+          </div>
+          <div className="grid md:grid-cols-2 gap-8 items-center">
+            <div>
+              <h3 className="text-2xl font-bold">Hakkımızda</h3>
+              <p className="mt-4 text-gray-600">Dernek olarak amaçlarımız: bağımlılıkla mücadelede topluma destek sağlamak, profesyonel rehabilitasyon çalışmaları yürütmek ve ailelere rehberlik etmektir. Bilimsel yaklaşımlar ve bireysel destek planları ile herkes için erişilebilir programlar sunuyoruz.</p>
+            </div>
+
+            <div className="bg-white p-6 rounded-xl shadow-sm">
+              <h4 className="font-semibold">Misyonumuz</h4>
+              <p className="mt-3 text-gray-600">Her bireyin saygıyla karşılandığı, desteklendiği ve yeniden hayata katılabildiği bir toplum hedefliyoruz.</p>
+
+              <h4 className="mt-6 font-semibold">Vizyonumuz</h4>
+              <p className="mt-3 text-gray-600">Uzman ekiplerle sürdürülebilir, kanıta dayalı ve kapsayıcı hizmet sunmak.</p>
+            </div>
+          </div>
+        </section>
+
+        {/* PROGRAMS */}
+        <section id="programs" className="bg-sky-50 py-12">
+          <div className="max-w-6xl mx-auto px-6">
+            <h3 className="text-2xl font-bold">Programlarımız</h3>
+            <p className="text-sm text-gray-500 italic mt-1">Bu içerikler yalnızca demo amaçlı hazırlanmıştır.</p>
+          </div>
+        </section>
+
+        {/* CONTACT */}
+        <section id="contact" className="max-w-4xl mx-auto px-6 py-12">
+          <h3 className="text-2xl font-bold">İletişim</h3>
+          <p className="text-sm text-gray-500 italic mt-1">Bu iletişim bilgileri gerçek değildir.</p>
+        </section>
+      </main>
+
+      {/* FOOTER */}
+      <footer className="bg-white border-t mt-12">
+        <div className="max-w-6xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="text-sm text-gray-600">© {new Date().getFullYear()} Bağımlılıkla Mücadele Derneği (Gerçek Değildir). Tüm hakları saklıdır.</p>
+          <p className="text-xs text-gray-400">Bu site tamamen eğitim ve örnek amaçlı hazırlanmıştır.</p>
+        </div>
+      </footer>
+    </div>
+  );
+}
